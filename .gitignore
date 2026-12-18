@@ -1,0 +1,16 @@
+# Database files
+*.db
+
+# Environment variables and secrets
+.env
+*.env
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+
+# User password files
+users.txt
+demo.txt
+challenge_users.txt

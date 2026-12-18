@@ -14,3 +14,4 @@ __pycache__/
 users.txt
 demo.txt
 challenge_users.txt
+.DS_Store
